@@ -69,7 +69,7 @@ To tie it all together I added validation to check the inputs.
 ![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/codetocheckinput.PNG)
 
 When clicking on the boxes all the previous entered data brings up the auto complete off. to make it nicer I turned this option off. 
-https://github.com/Ainzun1/assignment3internetprogramming/blob/main/autocompleteoff.PNG
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/autocompleteoff.PNG)
 
 I added code to form the website to different screen sizes
 ![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/screensizecodept1.PNG)
