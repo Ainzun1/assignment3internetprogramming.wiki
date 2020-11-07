@@ -3,11 +3,10 @@ Welcome to the assignment3internetprogramming wiki!
 For this assignment I had to develop a dynamic webpage with javascripts, signup form, and display data from the database. I hosted this webpage at https://aaiassignment.000webhostapp.com/. The sign up form also had to have data validation options. 
 
 I used visual basic to write the code for my website. I had an index form, CSS, and JavaScript form. I started with the html code in the index form and moved between index and css to start giving a template for my website.  Then used the css form to add a font, margins and a border. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/indexsetupwithexample.PNG)
 
 To insert the font I looked up google fonts and chose the inconsolata font and then copied the html code and inserted it into my index form. Here is a picture of what I did.
-INSERT IMAGE
-
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/insertingfont.PNG)
 I then had to add the font style to the css sheet as well and this is how I inserted it. 
 INSERT IMAGE
 
