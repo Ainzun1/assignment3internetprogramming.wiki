@@ -21,40 +21,57 @@ My next step was to format the buttons text and box.
 
 I then had to add a box to my submit button, while also formatting it to match the theme. The next two pictures is a before and after.
 ![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/addboxtosubmitbuttonpart1.PNG)
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/addboxtosubmitbuttonpart2.PNG)
+
 My next step was to add some box shadowing design to my website here is the code and the example. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/addingboxshadowbeforerotation.PNG)
 
 To add some style I rotated the box shadow. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/addingboxshadowafterrotation.PNG)
 
 I now added the javascript tag so that I can create transitions and flow to my website. The first thing I did was add a shadow to the selected form. There are two buttons to click, which was to sign up and to sign in. the shadow indicated which form you were on. Here is the code for the shadowing and the example in the picture. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/jsscriptchangingbuttoncolorwhenselectedpt1.PNG)
+
 The next picture is the other form selected showing that it is selected. 
-INSERT IMAGE
+https://github.com/Ainzun1/assignment3internetprogramming/blob/main/jsscriptchangingbuttoncolorwhenselectedpt2.PNG
 
 Using javascript, I separated the sign up button to show the sign up form when selected.
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/clickingsignupbuttonchangesheaderpt1.PNG)
 
-Still using javascript I made the sign in button show the sign in form. 
-INSERT IMAGE
+Still using javascript I made the sign in button show the sign in form. clicking the button changes the header as well. 
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/clickingsignupbuttonchangesheaderpt2.PNG)
 
 When clicking the submit button, the page ended up reloading which I did not want to happen. To fix that I added the code to prevent the page from loading. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/preventpageloadwithpreventdefaultmethod.PNG)
 
-After this i had to add the validation. When I added the code for the validation I noticed that the error was always showing and did not go away when switching the form. I used clear-form to get rid of the unnecessary error messages. 
-INSERT IMAGE
-INSERT IMAGE
+After this I had to add the validation. When I added the code for the validation I noticed that the error was always showing and did not go away when switching the form. I used clear-form to get rid of the unnecessary error messages. 
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/clearerrormessageswhenswitchingpt1.PNG)
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/errormessagesgonewhenformisswitched.PNG)
+
 
 I then had to add a minimum and maximum value to the username and password fields. INSERT IMAGE
-With javascript I had to add email validation to the website. I had to look up the function for this and add it to my java code. 
-INSERT IMAGE
+With JavaScript I had to add email validation to the website. I had to look up the function for this and add it to my java code. 
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/clearerrormessageswhenswitchingpt1.PNG)
 
 Here is a example of the validation error working properly. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/checkforminmaxinputlength.PNG)
+
 The next code to make sure the passwords match, and to check the values of the input using if and else statements. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/codetocheckinput.PNG)
+
+I had to look up the function to to validate email addresses and insert it into the code
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/validateemailadressfunction.PNG)
+
+after adding the function I tested to code to see if it will validate the email address. 
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/validatingemailaddress.PNG)
+
+To tie it all together I added validation to check the inputs. 
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/codetocheckinput.PNG)
+
+When clicking on the boxes all the previous entered data brings up the auto complete off. to make it nicer I turned this option off. 
+https://github.com/Ainzun1/assignment3internetprogramming/blob/main/autocompleteoff.PNG
 
 I added code to form the website to different screen sizes
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/screensizecodept1.PNG)
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/screensizecodept2.PNG)
 
