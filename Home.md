@@ -33,7 +33,7 @@ I now added the javascript tag so that I can create transitions and flow to my w
 ![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/jsscriptchangingbuttoncolorwhenselectedpt1.PNG)
 
 The next picture is the other form selected showing that it is selected. 
-https://github.com/Ainzun1/assignment3internetprogramming/blob/main/jsscriptchangingbuttoncolorwhenselectedpt2.PNG
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/jsscriptchangingbuttoncolorwhenselectedpt2.PNG)
 
 Using javascript, I separated the sign up button to show the sign up form when selected.
 ![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/clickingsignupbuttonchangesheaderpt1.PNG)
