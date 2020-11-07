@@ -8,20 +8,19 @@ I used visual basic to write the code for my website. I had an index form, CSS, 
 To insert the font I looked up google fonts and chose the inconsolata font and then copied the html code and inserted it into my index form. Here is a picture of what I did.
 ![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/insertingfont.PNG)
 I then had to add the font style to the css sheet as well and this is how I inserted it. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/addingfonttostylesheet.PNG)
 
 I used the container to format my boxes and text on the website. Used to set up the width, height, and to align it.
-
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/stylesheetformatting.PNG)
 
 I then added a heading, positioned and styled it. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/stylesheetaddheading.PNG)
 
 My next step was to format the buttons text and box. 
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/formattingbuttonsandtextbox.PNG)
 
 I then had to add a box to my submit button, while also formatting it to match the theme. The next two pictures is a before and after.
-INSERT IMAGE
+![](https://github.com/Ainzun1/assignment3internetprogramming/blob/main/addboxtosubmitbuttonpart1.PNG)
 INSERT IMAGE
 My next step was to add some box shadowing design to my website here is the code and the example. 
 INSERT IMAGE
